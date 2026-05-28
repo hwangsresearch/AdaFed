@@ -1,0 +1,3 @@
+round,TCP_loss,TCP_ade,TransFuser_loss,TransFuser_ade,InterFuser_loss,InterFuser_ade,LAV_loss,LAV_ade,ReasonNet_loss,ReasonNet_ade,VAD_loss,VAD_ade,UniAD_loss,UniAD_ade
+1,1.0774,1.7038,1.0276,1.7161,0.7681,1.2658,1.2192,2.0909,0.7833,1.2972,0.9110,1.5477,0.8582,1.4353
+2,1.0774,1.7038,1.0276,1.7161,0.7681,1.2658,1.2192,2.0909,0.7833,1.2972,0.9110,1.5477,0.8582,1.4353

@@ -1,0 +1,1 @@
+"""Pygame UI visualization modules."""

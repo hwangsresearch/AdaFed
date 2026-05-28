@@ -1,0 +1,40 @@
+# Citation metadata for the AdaFed repository.
+# Schema: https://citation-file-format.github.io/
+#
+# TODO: fill in the placeholders (marked `<...>`) with the
+#       authoritative paper title, author list, DOI, and pages
+#       once the ICUFN proceedings entry is published.
+
+cff-version: 1.2.0
+title: "AdaFed: Adaptive Selective Federated Learning for Heterogeneous Autonomous Driving Models"
+message: "If you use this software or refer to its results, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: "Hwang"
+    given-names: "Sunjun"
+    # orcid: "https://orcid.org/<ORCID-ID>"
+  # - family-names: "<CO_AUTHOR_LAST>"
+  #   given-names: "<CO_AUTHOR_FIRST>"
+repository-code: "https://github.com/hwangsresearch/AdaFed"
+license: Apache-2.0
+keywords:
+  - federated-learning
+  - autonomous-driving
+  - heterogeneous-models
+  - knowledge-distillation
+  - CARLA
+
+preferred-citation:
+  type: conference-paper
+  title: "AdaFed: Adaptive Selective Federated Learning for Heterogeneous Autonomous Driving Models"
+  authors:
+    - family-names: "Hwang"
+      given-names: "Sunjun"
+    # - family-names: "<CO_AUTHOR_LAST>"
+    #   given-names: "<CO_AUTHOR_FIRST>"
+  conference:
+    name: "International Conference on Ubiquitous and Future Networks (ICUFN)"
+  year: 2026
+  # month: <MONTH>
+  # pages: "<START>-<END>"
+  # doi: "<DOI>"

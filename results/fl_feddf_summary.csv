@@ -1,0 +1,8 @@
+model,best_ade_m,best_round,total_rounds,strategy,total_time_min
+TCP,3.26,1,10,feddf,786.3
+TransFuser,2.32,1,10,feddf,786.3
+InterFuser,2.26,1,10,feddf,786.3
+LAV,3.04,2,10,feddf,786.3
+ReasonNet,2.77,1,10,feddf,786.3
+VAD,4.41,2,10,feddf,786.3
+UniAD,2.34,1,10,feddf,786.3

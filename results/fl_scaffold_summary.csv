@@ -1,0 +1,8 @@
+model,best_ade_m,best_round,total_rounds,strategy,total_time_min
+TCP,2.39,4,10,scaffold,733.9
+TransFuser,2.30,5,10,scaffold,733.9
+InterFuser,2.25,3,10,scaffold,733.9
+LAV,2.46,9,10,scaffold,733.9
+ReasonNet,2.06,1,10,scaffold,733.9
+VAD,5.55,4,10,scaffold,733.9
+UniAD,2.25,9,10,scaffold,733.9

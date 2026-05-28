@@ -1,0 +1,71 @@
+# ────────────────────────────────────────────────────────────────
+#  AdaFed — Heterogeneous Autonomous Vehicle FL
+#  .gitignore
+# ────────────────────────────────────────────────────────────────
+
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+ENV/
+
+# ── Editor / OS metadata ──────────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ── Jupyter ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Logs and temp files ───────────────────────────────────────
+*.log
+*.tmp
+*.bak
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── CARLA (vendored, must be installed separately) ────────────
+CARLA_0.9.16/
+
+# ── Driving data (collected via scripts/collect_driving_data.py)
+data/
+
+# ── Pretrained / trained model weights ─────────────────────────
+# Use scripts/download_weights.py to fetch upstream pretrained.
+# IL/FL checkpoints are reproduced by scripts/train_imitation.py
+# and scripts/train_fl.py.
+weights/**/*.pth
+weights/**/*.pt
+weights/**/*.ckpt
+weights/**/*.bin
+weights/**/*.safetensors
+
+# Keep small training-history metadata so users can inspect curves
+# without downloading multi-GB weights.
+!weights/**/*.csv
+!weights/**/*.json
+
+# ── Misc ───────────────────────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz

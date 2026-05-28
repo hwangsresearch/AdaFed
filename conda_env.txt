@@ -1,0 +1,11 @@
+Conda Environment Name: hete_fl
+Python Version: 3.12 (required by CARLA 0.9.16 wheel)
+Creation Command: conda create -n hete_fl python=3.12 -y
+Activation: conda activate hete_fl
+
+Key Packages:
+  - PyTorch 2.6.0+cu124
+  - CARLA 0.9.16
+  - numpy 1.26.4 (< 2.0.0)
+  - pygame 2.6.1
+  - timm 1.0.25

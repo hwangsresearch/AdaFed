@@ -1,0 +1,72 @@
+[
+  {
+    "model": "TCP",
+    "params_M": 21.781189,
+    "best_val_loss": 1.0773869394640208,
+    "best_ade": 1.7038299053198176,
+    "best_epoch": 6,
+    "total_epochs": 16,
+    "time_min": 34.435750257968905,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\tcp\\il_baseline.pth"
+  },
+  {
+    "model": "TransFuser",
+    "params_M": 36.993346,
+    "best_val_loss": 1.0276632695616574,
+    "best_ade": 1.7162258617635462,
+    "best_epoch": 9,
+    "total_epochs": 19,
+    "time_min": 69.088026201725,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\transfuser\\il_baseline.pth"
+  },
+  {
+    "model": "InterFuser",
+    "params_M": 42.725763,
+    "best_val_loss": 0.7680897198099741,
+    "best_ade": 1.2657713919510778,
+    "best_epoch": 12,
+    "total_epochs": 22,
+    "time_min": 210.62731886307398,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\interfuser\\il_baseline.pth"
+  },
+  {
+    "model": "LAV",
+    "params_M": 35.539915,
+    "best_val_loss": 1.2191937450201773,
+    "best_ade": 2.090927857274728,
+    "best_epoch": 5,
+    "total_epochs": 15,
+    "time_min": 36.64888418912888,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\lav\\il_baseline.pth"
+  },
+  {
+    "model": "ReasonNet",
+    "params_M": 40.207874,
+    "best_val_loss": 0.7832618884659918,
+    "best_ade": 1.2972578550092648,
+    "best_epoch": 11,
+    "total_epochs": 21,
+    "time_min": 194.61041375001273,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\reasonnet\\il_baseline.pth"
+  },
+  {
+    "model": "VAD",
+    "params_M": 36.441856,
+    "best_val_loss": 0.9110577119606469,
+    "best_ade": 1.5477136397812525,
+    "best_epoch": 9,
+    "total_epochs": 19,
+    "time_min": 73.42012890974681,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\vad\\il_baseline.pth"
+  },
+  {
+    "model": "UniAD",
+    "params_M": 35.073779,
+    "best_val_loss": 0.8581586448238471,
+    "best_ade": 1.4352500871464933,
+    "best_epoch": 10,
+    "total_epochs": 20,
+    "time_min": 83.3364427725474,
+    "save_path": "D:\\coding\\Heterogeneous Autonomous Vehicle FL\\scripts\\..\\weights\\uniad\\il_baseline.pth"
+  }
+]

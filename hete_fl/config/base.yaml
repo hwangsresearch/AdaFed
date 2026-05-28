@@ -1,0 +1,89 @@
+# Heterogeneous Autonomous Vehicle FL - Global Configuration
+
+carla:
+  host: "localhost"
+  port: 2000
+  timeout: 30.0
+  map: "Town03"
+  fps: 20
+  quality: "Low"  # Low / Epic
+
+driving:
+  max_speed: 40.0          # km/h (직선 구간)
+  junction_speed: 25.0     # km/h (교차로)
+  emergency_brake: 0.0     # km/h (빨간불 정지)
+  sampling_resolution: 2.0 # meters (waypoint 간격)
+
+pid:
+  longitudinal:
+    K_P: 1.0
+    K_I: 0.05
+    K_D: 0.0
+  lateral:
+    K_P: 1.25
+    K_I: 0.3
+    K_D: 0.0
+  max_throttle: 0.75
+  max_brake: 0.5
+  max_steering: 0.8
+  dt: 0.05  # 1/fps
+
+sensors:
+  front_camera:
+    type: "sensor.camera.rgb"
+    width: 400
+    height: 300
+    fov: 100
+    transform:
+      x: 1.5
+      y: 0.0
+      z: 2.4
+      pitch: 0.0
+      yaw: 0.0
+  rear_camera:
+    type: "sensor.camera.rgb"
+    width: 320
+    height: 240
+    fov: 90
+    transform:
+      x: -4.0
+      y: 0.0
+      z: 1.5
+      pitch: -10.0
+      yaw: 180.0
+
+traffic_light_detection:
+  input_size: [64, 64]     # 신호등 감지 헤드 입력 크기
+  num_classes: 4           # red, green, yellow, none
+  confidence_threshold: 0.7
+
+ui:
+  window_width: 1280
+  window_height: 960
+  panel_width: 400
+  panel_height: 300
+  columns: 3
+  font_size: 18
+
+models:
+  - name: "TCP"
+    weight_file: "weights/tcp/model.pth"
+    enabled: true
+  - name: "TransFuser"
+    weight_file: "weights/transfuser/model.pth"
+    enabled: true
+  - name: "InterFuser"
+    weight_file: "weights/interfuser/model.pth"
+    enabled: true
+  - name: "LAV"
+    weight_file: "weights/lav/model.pth"
+    enabled: false
+  - name: "ReasonNet"
+    weight_file: "weights/reasonnet/model.pth"
+    enabled: false
+  - name: "VAD"
+    weight_file: "weights/vad/vad_tiny.pth"
+    enabled: false
+  - name: "UniAD"
+    weight_file: "weights/uniad/uniad_base_e2e.pth"
+    enabled: false

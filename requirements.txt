@@ -1,0 +1,36 @@
+# ────────────────────────────────────────────────────────────────
+#  AdaFed — Python dependencies
+#  Tested with Python 3.12 (CARLA 0.9.16 ships a 3.12 wheel).
+#
+#  PyTorch is pinned to a CUDA build; if you need a different
+#  CUDA / CPU build, install it manually from https://pytorch.org/
+#  before running `pip install -r requirements.txt`.
+# ────────────────────────────────────────────────────────────────
+
+# Deep learning
+torch==2.6.0
+torchvision==0.21.0
+timm==1.0.25
+
+# Numerics (CARLA 0.9.16 needs numpy < 2)
+numpy==1.26.4
+
+# CARLA Python API (must match CARLA server version)
+carla==0.9.16
+
+# Vision + data
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Visualization / UI
+pygame==2.6.1
+matplotlib>=3.8.0
+
+# Utilities
+tqdm>=4.66.0
+PyYAML>=6.0
+requests>=2.31.0
+gdown>=5.1.0          # for scripts/download_weights.py (Google Drive)
+
+# Optional: experiment logging / analysis
+pandas>=2.2.0

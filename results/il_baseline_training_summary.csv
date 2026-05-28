@@ -1,0 +1,8 @@
+model,params_M,best_val_loss,best_ade_m,best_epoch,total_epochs,time_min
+TCP,21.8,1.0774,1.70,6,16,34.4
+TransFuser,37.0,1.0277,1.72,9,19,69.1
+InterFuser,42.7,0.7681,1.27,12,22,210.6
+LAV,35.5,1.2192,2.09,5,15,36.6
+ReasonNet,40.2,0.7833,1.30,11,21,194.6
+VAD,36.4,0.9111,1.55,9,19,73.4
+UniAD,35.1,0.8582,1.44,10,20,83.3
