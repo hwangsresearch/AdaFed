@@ -15,6 +15,12 @@ AdaFed is a federated-learning algorithm for **architecturally heterogeneous** a
 2. **Soft alpha blending** — `w_new = α · w_avg + (1 - α) · w_local`, instead of overwriting local weights.
 3. **Validation-based rollback with α adaptation** — if a round worsens a client's ADE, the round is undone and α is decreased; otherwise α is increased.
 
+<p align="center">
+  <img src="figure/hetero_fl_ui.png" alt="Seven heterogeneous driving agents (TCP, TransFuser, InterFuser, LAV, ReasonNet, VAD, UniAD) running concurrently in CARLA with the AdaFed Pygame HUD" width="92%">
+  <br>
+  <em>All seven heterogeneous driving stacks running concurrently in one CARLA world (<code>main.py</code>). Each tile shows that agent's front camera, speed, and live throttle/steer/brake bars; the right-most panel is the global HUD.</em>
+</p>
+
 ---
 
 ## Table of contents
@@ -232,7 +238,7 @@ Per-round CSVs land in `results/`. The summary tables in this README and in the 
 
 ## Running the multi-agent simulation
 
-`main.py` spawns all seven trained agents in a single CARLA world plus NPC traffic, with a Pygame chase camera and live HUD.
+`main.py` spawns all seven trained agents in a single CARLA world plus NPC traffic, with a Pygame chase camera and live HUD (see the [hero screenshot above](#adafed-adaptive-selective-federated-learning-for-heterogeneous-autonomous-driving-models)).
 
 ```bash
 # Terminal 1: start the simulator
